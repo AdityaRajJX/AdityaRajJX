@@ -1,12 +1,23 @@
-- 👋 Hi, I’m @AdityaRajJX
-- 👀 I’m interested in Your M... Chemistry and Universe
-- 🌱 I’m currently learning. Just learning.
-- 💞️ I’m looking to collaborate on Self self-sustaining projects that can help people.
-- 📫 How to reach me - Via my X 
-- 😄 Pronouns: He/Him
-- ⚡ Fun fact: I am batman
+# Aditya Raj
 
-<!---
-AdityaRajJX/AdityaRajJX is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+First-year B.Tech CSE student at IILM, Greater Noida. Interested in quant finance, AI/ML, and Solana.
+
+## Currently
+
+- Studying computer science at IILM, Greater Noida
+- Taking part in hackathons and Solana workshops
+- Looking for quant and AI internships for summer 2027
+
+## Building
+
+- [daily-quant](https://github.com/AdityaRajJX/daily-quant) — one problem solved each day, covering probability puzzles, ML from scratch with numpy, and DSA, each worked out and explained.
+- Sticky Concept — an automated pipeline for stickman explainer and Shorts videos (Node, puppeteer, ffmpeg, Kokoro TTS, faster-whisper captions). Not public yet.
+- Krishi-AI — an AI project for agriculture. Not public yet.
+
+## Interests / tools
+
+Python, numpy, JavaScript/Node, ffmpeg, and Solana basics.
+
+## Reach me
+
+[X](https://x.com/0xSemicolon)
